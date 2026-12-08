@@ -1,0 +1,21 @@
+{
+  "name": "tiabaithia-skills",
+  "owner": {
+    "name": "tiabaithia"
+  },
+  "metadata": {
+    "description": "Skills for Claude for thinking through products, services and go-to-market plans.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "product-idea-review",
+      "description": "A guided strategic interview, based on Pragmatic Marketing's 20 practical rules for product management, that pressure-tests a product, service or go-to-market idea and saves a strategy brief with a scorecard, a verdict and an evidence to-do list.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/product-idea-review"
+      ]
+    }
+  ]
+}
